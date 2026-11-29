@@ -5,6 +5,12 @@
     "pages/menu/menu",
     "pages/pay/pay"
   ],
+  "plugins": {
+    "WechatSI": {
+      "version": "0.3.5",
+      "provider": "wx0000000000000000"
+    }
+  },
   "window": {
     "navigationBarTextStyle": "white",
     "navigationBarBackgroundColor": "#141719",
