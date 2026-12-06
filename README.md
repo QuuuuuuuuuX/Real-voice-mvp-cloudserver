@@ -76,3 +76,30 @@ DEEPSEEK_API_KEY=sk-xxx python3 selfplay.py --sessions 8 --mode normal
 - `PROVIDER`：deepseek / ollama
 - `DEEPSEEK_API_KEY`、`MULTIMODAL_API_KEY`（图片识别菜单用）
 - 详见 `.env.example`
+
+## 安全与配置说明
+
+本仓库是公开仓库，**代码与提交历史中不包含任何真实凭据**：
+
+- 服务器地址、内网地址、小程序 AppID 一律用占位符表示（`YOUR_SERVER_IP` / `127.0.0.1` / `wx0000000000000000`）
+- API Key、部署密码只通过环境变量注入，仓库里仅保留 `.env.example` 模板
+- `.env`、`.deploy.env` 以及运行时数据（订单、会话、日志）均已在 `.gitignore` 中排除
+
+本地运行 / 部署前：
+
+```bash
+cp .env.example .env        # 填入 DEEPSEEK_API_KEY、MULTIMODAL_API_KEY、WX_APPID 等
+```
+
+服务器部署另需在仓库根目录建 `.deploy.env`（同样不入库）：
+
+```bash
+SERVER_HOST=<服务器 IP>
+SERVER_USER=<SSH 用户>
+SERVER_PASSWORD=<SSH 密码>
+SERVER_REPO=<服务器上的仓库路径>
+```
+
+小程序端：把 `frontend/config.js` 中的 `YOUR_SERVER_IP` 替换成实际后端地址即可。
+
+> 原则：凭据只存在于部署环境的变量中，不进入版本库，也不出现在提交历史里。
