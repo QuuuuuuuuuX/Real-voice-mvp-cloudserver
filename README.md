@@ -103,3 +103,13 @@ SERVER_REPO=<服务器上的仓库路径>
 小程序端：把 `frontend/config.js` 中的 `YOUR_SERVER_IP` 替换成实际后端地址即可。
 
 > 原则：凭据只存在于部署环境的变量中，不进入版本库，也不出现在提交历史里。
+
+## 团队
+
+| 成员 | GitHub |
+|---|---|
+| 吴海钺 (Haiyue Wu) | [@QuuuuuuuuuX](https://github.com/QuuuuuuuuuX) |
+| 章赵毅 (Zhaoyi Zhang) | — |
+| 高家宝 (Jiabao Gao) | [@FrankDebruyne508](https://github.com/FrankDebruyne508) |
+
+完整名单见 [CONTRIBUTORS.md](CONTRIBUTORS.md)。
