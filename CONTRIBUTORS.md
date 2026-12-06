@@ -4,8 +4,8 @@
 
 | 成员 | GitHub |
 |---|---|
-| 吴海钺 (Haiyue Wu) | [@QuuuuuuuuuX](https://github.com/QuuuuuuuuuX) |
-| 章赵毅 (Zhaoyi Zhang) | — |
-| 高家宝 (Jiabao Gao) | [@FrankDebruyne508](https://github.com/FrankDebruyne508) |
+| [@QuuuuuuuuuX](https://github.com/QuuuuuuuuuX) | https://github.com/QuuuuuuuuuX |
+| [@Terrence20070515](https://github.com/Terrence20070515) | https://github.com/Terrence20070515 |
+| [@FrankDebruyne508](https://github.com/FrankDebruyne508) | https://github.com/FrankDebruyne508 |
 
 Xi'an Jiaotong-Liverpool University · Innovation Factory
