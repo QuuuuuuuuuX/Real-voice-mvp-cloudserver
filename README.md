@@ -1,4 +1,4 @@
-# Real-voice · 川味小馆 AI 点餐助手
+# Real-voice · AI 点餐助手
 
 微信小程序 AI 点餐系统（FastAPI + DeepSeek Function Calling + 腾讯云 Docker）。
 顾客自然语言点餐全流程，店家 Web 后台管理订单与菜单。
